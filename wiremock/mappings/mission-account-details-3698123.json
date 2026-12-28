@@ -1,0 +1,60 @@
+{
+  "priority": 10,
+  "request": {
+    "method": "POST",
+    "urlPath": "/customer/account-details",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$[?(@.accountNumber == '3698123' || @.invoiceNumber == '106656587')]"
+      }
+    ]
+  },
+  "response": {
+    "fixedDelayMilliseconds": 1000,
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "sourceSystem": "Mission",
+      "accountNumber": "3698123",
+      "customer": {
+        "profile": {
+          "firstName": "Ankit",
+          "lastName": "Chauhan",
+          "email": "ankitchauhan@example.com",
+          "phone": "3214713835"
+        },
+        "billingAddress": {
+          "addressLine1": "123 Kore AI India Ltd",
+          "addressLine2": "",
+          "city": "Hyderabad",
+          "state": "TG",
+          "zip": "500089"
+        },
+        "serviceAddresses": [
+          {
+            "locationId": "10001",
+            "addressLine1": "123 Kore AI India Ltd",
+            "city": "Hyderabad",
+            "state": "TG",
+            "zip": "500089"
+          }
+        ]
+      },
+      "invoices": [
+        {
+          "invoiceNumber": "106656587",
+          "invoiceType": "Standard",
+          "consolidatedInvoiceNumber": "null",
+          "amount": 102.50,
+          "invoiceDate": "20201115",
+          "invoiceDueDate": "20201215",
+          "isPayable": true,
+          "isAnnounceable": false,
+          "brand": "TERMINIX"
+        }
+      ]
+    }
+  }
+}
