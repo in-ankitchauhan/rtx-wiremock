@@ -46,12 +46,12 @@
         {
           "invoiceNumber": "106656587",
           "invoiceType": "Standard",
-          "consolidatedInvoiceNumber": "null",
+          "consolidatedInvoiceNumber": null,
           "amount": 102.50,
           "invoiceDate": "20201115",
           "invoiceDueDate": "20201215",
           "isPayable": true,
-          "isAnnounceable": false,
+          "isAnnounceable": true,
           "brand": "TERMINIX"
         }
       ]
