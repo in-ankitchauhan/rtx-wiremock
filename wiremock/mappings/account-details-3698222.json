@@ -1,0 +1,71 @@
+{
+  "priority": 10,
+  "request": {
+    "method": "POST",
+    "urlPath": "/customer/account-details",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": "$[?(@.accountNumber == '3698222')]"
+      }
+    ]
+  },
+  "response": {
+    "fixedDelayMilliseconds": 1000,
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "sourceSystem": "PestPac",
+      "accountNumber": "3698222",
+      "customer": {
+        "profile": {
+          "firstName": "Ankit",
+          "lastName": "Chauhan",
+          "email": "ankitchauhan@example.com",
+          "phone": "3214713835"
+        },
+        "billingAddress": {
+          "addressLine1": "742 Evergreen Terrace",
+          "addressLine2": "",
+          "city": "Dallas",
+          "state": "TX",
+          "zip": "75201"
+        },
+        "serviceAddresses": [
+          {
+            "locationId": "10001",
+            "addressLine1": "742 Evergreen Terrace",
+            "city": "Dallas",
+            "state": "TX",
+            "zip": "75201"
+          }
+        ]
+      },
+      "invoices": [
+        {
+          "invoiceNumber": "106626287",
+          "invoiceType": "Standard",
+          "consolidatedInvoiceNumber": "null",
+          "amount": 500.39,
+          "invoiceDate": "20201115",
+          "invoiceDueDate": "20201215",
+          "isPayable": true,
+          "isAnnounceable": false,
+          "brand": "TERMINIX"
+        },
+        {
+          "invoiceNumber": "106635387",
+          "invoiceType": "Standard",
+          "consolidatedInvoiceNumber": "null",
+          "amount": 84.00,
+          "invoiceDate": "20201115",
+          "invoiceDueDate": "20201215",
+          "isPayable": true,
+          "isAnnounceable": false,
+          "brand": "TERMINIX"
+        }
+      ]
+    }
+  }
+}
