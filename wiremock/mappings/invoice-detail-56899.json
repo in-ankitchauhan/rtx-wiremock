@@ -1,0 +1,33 @@
+{
+  "priority": 10,
+  "request": {
+    "method": "GET",
+    "urlPath": "/v1/billing/invoices/56899",
+    "queryParameters": {
+      "correlation_id": {
+        "matches": ".+"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "sourceSystem": "PestPac",
+      "invoices": [
+        {
+          "invoiceNumber": "56899",
+          "invoiceId": "111766945",
+          "customerBillingId": "12345",
+          "amount": 0,
+          "invoiceDate": "20250801",
+          "invoiceDueDate": "20250801",
+          "locationId": "3400722",
+          "paymentStatus": null
+        }
+      ]
+    }
+  }
+}
