@@ -5,7 +5,7 @@
     "urlPath": "/customer/account-details",
     "bodyPatterns": [
       {
-        "matchesJsonPath": "$[?(@.accountNumber == '3698222')]"
+        "matchesJsonPath": "$[?(@.accountNumber == '3698222' || @.invoiceNumber == '106626287')]"
       }
     ]
   },
