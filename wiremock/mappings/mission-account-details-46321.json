@@ -1,0 +1,177 @@
+{
+  "priority": 10,
+  "request": {
+    "method": "POST",
+    "urlPath": "/customer/account-details",
+    "bodyPatterns": [
+      {
+         "matchesJsonPath": "$[?(@.accountNumber == '46321' || @.invoiceNumber == '452398980')]"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "Status": {
+        "StatusMessage": "Customer billing summary retrieved successfully",
+        "StatusCode": "200",
+        "LastSyncIdentifier": null
+      },
+      "Accounts": [
+        {
+          "SourceSystem": "Mission",
+          "AccountNumber": "46321",
+          "CustomerBillingId": "52171",
+          "Customer": {
+            "Profile": {
+              "FirstName": "",
+              "LastName": "SAWYERS",
+              "Email": null,
+              "Phone": "3075658899",
+              "MarketType": "Residential"
+            },
+            "BillingAddress": {
+              "AddressLine1": null,
+              "AddressLine2": null,
+              "City": null,
+              "State": null,
+              "Zip": null
+            },
+            "ServiceAddresses": [
+              {
+                "LocationId": "4",
+                "AddressLine1": "1828 FIELD COVE DR",
+                "AddressLine2": "",
+                "City": "PLANO",
+                "State": "TX",
+                "Zip": "75023"
+              }
+            ]
+          },
+          "Invoices": [
+            {
+              "InvoiceNumber": "452398980",
+              "InvoiceID": "452398980",
+              "Amount": 108,
+              "InvoiceDate": "12/24/2026",
+              "InvoiceDueDate": "12/24/2026",
+              "IsPayable": true,
+              "IsAnnounceable": true,
+              "LocationId": "",
+              "Brand": "",
+              "ConsolidatedInvoiceNumber": "",
+              "NestedInvoiceNumbers": []
+            },
+            {
+              "InvoiceNumber": "452398781",
+              "InvoiceID": "452398781",
+              "Amount": 108,
+              "InvoiceDate": "11/24/2026",
+              "InvoiceDueDate": "11/24/2026",
+              "IsPayable": true,
+              "IsAnnounceable": true,
+              "LocationId": "",
+              "Brand": "",
+              "ConsolidatedInvoiceNumber": "",
+              "NestedInvoiceNumbers": []
+            },
+            {
+              "InvoiceNumber": "452398607",
+              "InvoiceID": "452398607",
+              "Amount": 108,
+              "InvoiceDate": "10/24/2026",
+              "InvoiceDueDate": "10/24/2026",
+              "IsPayable": true,
+              "IsAnnounceable": true,
+              "LocationId": "",
+              "Brand": "",
+              "ConsolidatedInvoiceNumber": "",
+              "NestedInvoiceNumbers": []
+            },
+            {
+              "InvoiceNumber": "452409191",
+              "InvoiceID": "452409191",
+              "Amount": 108,
+              "InvoiceDate": "09/24/2026",
+              "InvoiceDueDate": "09/24/2026",
+              "IsPayable": true,
+              "IsAnnounceable": false,
+              "LocationId": "",
+              "Brand": "",
+              "ConsolidatedInvoiceNumber": "",
+              "NestedInvoiceNumbers": []
+            },
+            {
+              "InvoiceNumber": "452412540",
+              "InvoiceID": "452412540",
+              "Amount": 108,
+              "InvoiceDate": "08/24/2026",
+              "InvoiceDueDate": "08/24/2026",
+              "IsPayable": true,
+              "IsAnnounceable": false,
+              "LocationId": "",
+              "Brand": "",
+              "ConsolidatedInvoiceNumber": "",
+              "NestedInvoiceNumbers": []
+            },
+            {
+              "InvoiceNumber": "452396627",
+              "InvoiceID": "452396627",
+              "Amount": 108,
+              "InvoiceDate": "07/24/2026",
+              "InvoiceDueDate": "07/24/2026",
+              "IsPayable": true,
+              "IsAnnounceable": false,
+              "LocationId": "",
+              "Brand": "",
+              "ConsolidatedInvoiceNumber": "",
+              "NestedInvoiceNumbers": []
+            },
+            {
+              "InvoiceNumber": "452396602",
+              "InvoiceID": "452396602",
+              "Amount": 108,
+              "InvoiceDate": "06/24/2026",
+              "InvoiceDueDate": "06/24/2026",
+              "IsPayable": true,
+              "IsAnnounceable": false,
+              "LocationId": "",
+              "Brand": "",
+              "ConsolidatedInvoiceNumber": "",
+              "NestedInvoiceNumbers": []
+            },
+            {
+              "InvoiceNumber": "452396603",
+              "InvoiceID": "452396603",
+              "Amount": 108,
+              "InvoiceDate": "06/24/2026",
+              "InvoiceDueDate": "06/24/2026",
+              "IsPayable": true,
+              "IsAnnounceable": false,
+              "LocationId": "",
+              "Brand": "",
+              "ConsolidatedInvoiceNumber": "",
+              "NestedInvoiceNumbers": []
+            },
+            {
+              "InvoiceNumber": "452396604",
+              "InvoiceID": "452396604",
+              "Amount": 129.6,
+              "InvoiceDate": "06/24/2026",
+              "InvoiceDueDate": "06/24/2026",
+              "IsPayable": true,
+              "IsAnnounceable": false,
+              "LocationId": "",
+              "Brand": "",
+              "ConsolidatedInvoiceNumber": "",
+              "NestedInvoiceNumbers": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
